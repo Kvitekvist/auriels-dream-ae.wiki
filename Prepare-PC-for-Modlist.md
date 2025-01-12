@@ -12,12 +12,12 @@ This modlist requires that you own the Skyrim Anniversry Edition (Skyrim AE), wi
 
 ### Set the Game Language to English
 
-The install will fail if Skyrim is not installed in English. We **will not give support to people with a non-English game**. Wabbajack does not support SkyrimVR files in other languages either.
+The install will fail if Skyrim is not installed in English. We **will not give support to people with a non-English game**. Wabbajack does not support Skyrim files in other languages either.
 Open the Steam Properties window, navigate to the _Language_ tab, and select _English_ from the dropdown menu.
 
 ### Clean Skyrim
 
-You can skip this step if you did not install Skyrim VR yet.  
+You can skip this step if you did not install Skyrim yet.  
 Delete the following directories:
 
 1. Open Steam
@@ -35,13 +35,13 @@ Delete the following directories:
 
 Check these paths carefully. There are several paths that are critical for Wabbajack lists to work correctly. Do not skip these.
 
-### 1. SkyrimVR Install Folder
+### 1. Skyrim Install Folder
 
 **NEVER** install Skyrim Special Edition in `C:\Program Files (x86)\Steam\steamapps\common\Skyrim Special Edition`.  
 Instead, install Skyrim Special Edition in a folder similar to `C:\Steam\steamapps\common\Skyrim Special Edition` or `D:\Steam\steamapps\common\Skyrim Special Edition`.
 
 **Why?**  
-Windows and antivirus programs have a higher level of protection on certain folders. Installing SkyrimVR here can block the file manager we use to inject files directly into the SkyrimVR folder.  
+Windows and antivirus programs have a higher level of protection on certain folders. Installing Skyrim here can block the file manager we use to inject files directly into the Skyrim folder.  
 If you messed this up and you decide to move the Skyrim folder after installing the modlist, make sure to also rerun Wabbajack to update the new paths.
 
 If you need to install a second Steam library on the C drive, you can use [this tool](https://github.com/LostDragonist/steam-library-setup-tool/wiki/Usage-Guide) to add additional library folders to Steam.
